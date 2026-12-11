@@ -1,5 +1,4 @@
-﻿
- // C:\DataFlex Projects\FutbolWebApp\AppSrc\SelectEquipo.wo
+﻿// C:\DataFlex Projects\FutbolWebApp\AppSrc\SelectEquipo.wo
 // Vista de consulta de equipos
 
 Use cWebView.pkg
@@ -126,6 +125,7 @@ Object oSelectEquipo is a cWebView
 
         Case Begin
             Case (NavigateData.eNavigateType = nfFromParent)
+                // Vista abierta desde una liga: mostrar equipos relacionados.
                 Case Break
 
             Case (NavigateData.eNavigateType = nfFromChild)
